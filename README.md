@@ -1,2 +1,3 @@
-# s12-web-sserver-demo
-This is a Repository to get you started with webserver (apache2).
+# Newsgrid
+
+A demo news website using CSS grid.
